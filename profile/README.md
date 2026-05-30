@@ -15,7 +15,7 @@
 
 ## 🚀 About Me
 
-I'm a **Senior Cloud Architect and DevOps Lead** with **9+ years** of hands-on experience designing and implementing enterprise-grade cloud infrastructure solutions. My expertise spans multi-cloud platforms (GCP, AWS, Azure), Kubernetes orchestration, and advanced DevOps practices.
+I'm a **Senior Cloud Architect and DevOps Lead** with **10+ years** of hands-on experience designing and implementing enterprise-grade cloud infrastructure solutions. My expertise spans multi-cloud platforms (GCP, AWS, Azure), Kubernetes orchestration, and advanced DevOps practices.
 
 I specialize in:
 - 🏗️ Enterprise cloud platform engineering and architecture
